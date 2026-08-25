@@ -1,3 +1,5 @@
+
+
 # 🎬 SenBen: Sensitive Scene Graphs for Explainable Content Moderation
 
 [![arXiv](https://img.shields.io/badge/arXiv-2604.08819-b31b1b.svg)](https://arxiv.org/abs/2604.08819)
@@ -69,7 +71,7 @@ Sorted by Tag F1 descending. F1<sup>safe</sup> is binary safe vs unsafe F1 over 
 
 ## Code
 
-Inference, evaluation, training, and 18 baseline runners are in progress and will land in a follow-up commit. Watch the repo for updates.
+Inference, evaluation, training, and 18 baseline runners are in progress and will land in a follow-up commit. Watch the repo for updates. The project page source is in `docs/` and is deployed to GitHub Pages via `.github/workflows/pages.yml`.
 
 ## License
 
